@@ -13,8 +13,7 @@ import 'jpeg_frame.dart';
 import 'jpeg_info.dart';
 import 'jpeg_jfif.dart';
 import 'jpeg_marker.dart';
-import 'jpeg_quantize_stub.dart'
-    if (dart.library.io) '_jpeg_quantize_io.dart'
+import '_jpeg_quantize_io.dart'
     if (dart.library.js) '_jpeg_quantize_html.dart';
 import 'jpeg_scan.dart';
 
